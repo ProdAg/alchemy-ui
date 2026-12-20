@@ -36,26 +36,10 @@
   /* Type */
   --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
   --mono: ui-monospace, 'SF Mono', Menlo, monospace;
-  --text-xs: 11.5px;
-  --text-sm: 12.5px;
-  --text-md: 14px;
-  --text-lg: 15px;
-  --text-xl: 18px;
-  --text-2xl: 24px;
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
   --leading: 1.5;
-
-  /* Space */
-  --space-1: 2px;
-  --space-2: 4px;
-  --space-3: 6px;
-  --space-4: 8px;
-  --space-5: 10px;
-  --space-6: 12px;
-  --space-7: 16px;
-  --space-8: 24px;
 
   /* Radius */
   --r-1: 6px;
@@ -69,6 +53,121 @@
   --control-sm: 28px;
   --sidebar-w: 200px;
   --drawer-w: 380px;
+
+  /* Palette: one-off colours the interface uses, named by value until each has a role */
+  --palette-0969da: #0969da;
+  --palette-0a4db0: #0a4db0;
+  --palette-0a6b2d: #0a6b2d;
+  --palette-1b5e2b: #1b5e2b;
+  --palette-1f1e1d: #1f1e1d;
+  --palette-1f2328: #1f2328;
+  --palette-2c2c2c: #2c2c2c;
+  --palette-2f7bf0: #2f7bf0;
+  --palette-3d3d3d: #3d3d3d;
+  --palette-484848: #484848;
+  --palette-59616e: #59616e;
+  --palette-5c6370: #5c6370;
+  --palette-666666: #666666;
+  --palette-6b6a66: #6b6a66;
+  --palette-7a1f1f: #7a1f1f;
+  --palette-7b2fa5: #7b2fa5;
+  --palette-888888: #888888;
+  --palette-8a3ffc: #8a3ffc;
+  --palette-8b8d94: #8b8d94;
+  --palette-a33f08: #a33f08;
+  --palette-b3261e: #b3261e;
+  --palette-b5b5b5: #b5b5b5;
+  --palette-bdbdbd: #bdbdbd;
+  --palette-c0392b: #c0392b;
+  --palette-c8c8c8: #c8c8c8;
+  --palette-c9c9c9: #c9c9c9;
+  --palette-c9ccd2: #c9ccd2;
+  --palette-cfe0fb: #cfe0fb;
+  --palette-dcdee2: #dcdee2;
+  --palette-dddddd: #dddddd;
+  --palette-e2f5e6: #e2f5e6;
+  --palette-e4e5e8: #e4e5e8;
+  --palette-e8e8e8: #e8e8e8;
+  --palette-ececec: #ececec;
+  --palette-f0efed: #f0efed;
+  --palette-f1f2f4: #f1f2f4;
+  --palette-f3f3f5: #f3f3f5;
+  --palette-f5f5f5: #f5f5f5;
+  --palette-f6f8fa: #f6f8fa;
+  --palette-f8d4d0: #f8d4d0;
+  --palette-fbe4e4: #fbe4e4;
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Type: font sizes in use, named by their pixel value */
+  --text-11: 11px;
+  --text-11-5: 11.5px;
+  --text-12: 12px;
+  --text-12-5: 12.5px;
+  --text-13: 13px;
+  --text-13-5: 13.5px;
+  --text-14: 14px;
+  --text-15: 15px;
+  --text-16: 16px;
+  --text-18: 18px;
+  --text-20: 20px;
+  --text-24: 24px;
+
+  /* Space: named by pixel value */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-5: 5px;
+  --space-6: 6px;
+  --space-7: 7px;
+  --space-8: 8px;
+  --space-9: 9px;
+  --space-10: 10px;
+  --space-11: 11px;
+  --space-12: 12px;
+  --space-13: 13px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-20: 20px;
+  --space-22: 22px;
+  --space-24: 24px;
+  --space-26: 26px;
+  --space-28: 28px;
+  --space-30: 30px;
+  --space-32: 32px;
+  --space-34: 34px;
+  --space-36: 36px;
+  --space-40: 40px;
+
+  /* Radius, extra */
+  --r-0: 2px;
+  --r-xs: 4px;
+  --r-round: 50%;
+
+  /* Layers */
+  --z-1: 1;
+  --z-2: 2;
+  --z-3: 3;
+  --z-4: 4;
+  --z-5: 5;
+  --z-6: 6;
+  --z-8: 8;
+  --z-10: 10;
+  --z-12: 12;
+  --z-14: 14;
+  --z-15: 15;
+  --z-20: 20;
+  --z-30: 30;
+
+  /* Motion, in milliseconds */
+  --dur-10: 10ms;
+  --dur-120: 120ms;
+  --dur-150: 150ms;
+  --dur-180: 180ms;
+  --dur-250: 250ms;
+  --dur-350: 350ms;
+  --dur-500: 500ms;
 
   /* Elevation */
   --shadow-input: 0 2px 10px rgb(0 0 0 / 0.05);

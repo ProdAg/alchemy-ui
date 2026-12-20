@@ -1,5 +1,5 @@
-.field { display: flex; align-items: center; gap: var(--space-4); height: var(--control-h); padding: 0 var(--space-5); background: var(--bg-field); border-radius: var(--r-2); }
+.field { display: flex; align-items: center; gap: var(--space-8); height: var(--control-h); padding: 0 var(--space-10); background: var(--bg-field); border-radius: var(--r-2); }
 .field:focus-within { outline: 2px solid var(--focus); }
 .field input { flex: 1; min-width: 0; border: 0; background: none; outline: 0; }
 .field input::placeholder { color: var(--text-3); }
-.field-error { margin: var(--space-2) 0 0; color: var(--danger); font: 400 var(--text-sm)/1.4 var(--font); }
+.field-error { margin: var(--space-4) 0 0; color: var(--danger); font: 400 var(--text-12-5)/1.4 var(--font); }

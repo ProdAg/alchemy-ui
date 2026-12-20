@@ -1,0 +1,3 @@
+/* The app locks the page (no scrolling); the docs page needs to scroll. */
+html, body { height: auto; overflow: auto; }
+.app { min-width: 900px; }
