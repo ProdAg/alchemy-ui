@@ -7,3 +7,5 @@ The design system of the alchemy-2 interface: its colours, type, spacing, radii,
 - `index.html`: open in a browser to see every token and component.
 
 Not yet done: alchemy-2 itself still uses its own `tokens.css` (it does not read this folder), and its `globals.css` has hard-coded values (for example 12.5px, `#fbeae6`) that this system names as tokens. Keep the two in step by hand until alchemy-2 imports this one.
+
+Also here: `src/components/<Name>/` (a React component, its CSS and stories, using the same rules as `components.css`) and `icons/` (the SVG icons the alchemy-2 interface uses, from Lucide).
