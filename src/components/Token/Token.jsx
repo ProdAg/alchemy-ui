@@ -1,5 +1,5 @@
 import { Swatch } from '../Swatch/Swatch'
-/** One token in the list: name, value, and badges. `linked` shows the value it resolves to. */
+/** One token in the list. It lays out on the three columns of a surrounding `.rows` grid (name, swatch, value), so place it inside one (TokenSet does). Shows name, value, and badges. `linked` shows the value it resolves to. */
 export function Token({ name, value, swatch, resolved, selected = false, badges, onSelect }) {
   return (
     <div className="token" aria-current={selected}>
