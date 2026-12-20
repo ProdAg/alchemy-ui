@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8"><title>Alchemy UI</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="components.css">
+<style>main{max-width:760px;margin:32px auto;padding:0 16px}h2{font-size:var(--text-lg);margin:28px 0 8px}.sw{display:inline-grid;gap:4px;width:110px;margin:0 8px 8px 0;font-size:var(--text-sm)}.sw i{height:36px;border:1px solid var(--line);border-radius:var(--r-2)}.r{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}</style>
+<main><h1>Alchemy UI</h1><p>The look of the alchemy-2 interface.</p>
+<h2>Colour</h2><div id="c"></div>
+<h2>Type</h2><div id="t"></div>
+<h2>Radius</h2><div class="r" id="r"></div>
+<h2>Components</h2>
+<div class="r"><button class="button">Button</button><button class="button primary">Primary</button><button class="button danger">Danger</button><button class="button" disabled>Disabled</button><button class="icon-btn" aria-label="More">⋯</button></div>
+<div class="r"><span class="badge">Badge</span><span class="badge info">Info</span><span class="badge warn">Warn</span><span class="badge danger">Danger</span></div>
+<div class="r"><label class="field"><input placeholder="Search"></label><select class="select"><option>Select</option></select></div>
+<div class="card" style="max-width:320px">Card</div>
+<p class="notice">Notice</p>
+<div class="menu" style="max-width:240px"><button class="row">Row</button><button class="row" aria-current="true">Selected row</button></div>
+</main>
+<script>
+const g=(id,h)=>document.getElementById(id).innerHTML=h,v=[...document.styleSheets[0].cssRules[0].style].filter(n=>n.startsWith('--'));
+const val=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+g('c',v.filter(n=>/^--(bg|line|text|link|danger|warn|focus|inspect|primary|scrim)/.test(n)&&val(n)[0]!=='v').map(n=>`<span class="sw"><i style="background:var(${n})"></i>${n}<br>${val(n)}</span>`).join(''));
+g('t',v.filter(n=>n.startsWith('--text-')&&val(n).endsWith('px')).map(n=>`<div style="font-size:var(${n})">${n} ${val(n)} The quick brown fox</div>`).join(''));
+g('r',v.filter(n=>n.startsWith('--r-')).map(n=>`<span class="sw"><i style="border-radius:var(${n})"></i>${n} ${val(n)}</span>`).join(''));
+</script>
