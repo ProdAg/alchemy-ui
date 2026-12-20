@@ -1,0 +1,4 @@
+.badge { background: var(--bg-badge); border-radius: var(--r-pill); padding: 0 7px; font-size: var(--text-xs); line-height: 18px; color: var(--text-2); white-space: nowrap; }
+.badge.danger { color: var(--danger); background: var(--bg-danger); }
+.badge.warn { color: var(--warn); background: var(--bg-notice); }
+.badge.info { color: var(--link); background: var(--bg-info); }

@@ -1,0 +1,6 @@
+.button { background: var(--bg-button); border-radius: var(--r-2); padding: 6px 12px; }
+.button:not(:disabled):hover { background: var(--bg-badge); }
+.button.primary { background: var(--primary); color: var(--text-inverse); }
+.button.primary:not(:disabled):hover { background: var(--primary-hover); }
+.button.danger { background: var(--danger); color: var(--text-inverse); }
+.button.with-icon { display: inline-flex; align-items: center; gap: var(--space-3); }
