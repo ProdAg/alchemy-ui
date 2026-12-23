@@ -16,3 +16,5 @@ Storybook: `npm run storybook` (port 6006), config in `.storybook/`. It loads `t
 `src/components/` now covers the app's parts (header, sidebar, menu, chat, change and code cards, tokens, modal, drawer, import screen, whole-app shell) as well as the basic controls. Components use the app's own class names, so the markup matches the app's.
 
 Not covered: the app's panels that depend on live data (Preview and Build tabs, the Component builder, Style editor) are in `app.css` but have no component yet.
+
+Registry: `npm run registry:build` writes `public/r/` (shadcn-style `registry.json` and one JSON per item with its files). `vercel.json` makes Vercel run it on every push, so a push to GitHub publishes the registry. The demo page is `~/projects/alchemy-ui-demo`. Publishing is meant to become a per-system choice in alchemy-2 (registry now, npm later).

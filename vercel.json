@@ -1,0 +1,10 @@
+{
+  "installCommand": "echo skip",
+  "buildCommand": "node scripts/build-registry.mjs",
+  "outputDirectory": "public",
+  "headers": [
+    { "source": "/r/(.*)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] }
+  ]
+}
